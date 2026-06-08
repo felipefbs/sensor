@@ -19,5 +19,5 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY sensor.py .
 
 # Comando que será executado quando o container iniciar
-CMD ["python", "-u", "main.py"]
+CMD ["python", "-u", "sensor.py"]
 
