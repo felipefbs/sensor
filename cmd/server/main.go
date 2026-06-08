@@ -21,7 +21,7 @@ func main() {
 	bucket := "bucket"
 	org := "org"
 	token := "Token0=="
-	url := "http://localhost:8086"
+	url := "http://influxdb2:8086"
 
 	client := influxdb2.NewClient(url, token)
 

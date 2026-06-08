@@ -35,6 +35,15 @@ services:
         target: /var/lib/grafana
     depends_on:
       - influxdb2
+
+  server:
+    build:
+      context: .
+    ports:
+      - 42069:42069
+    depends_on:
+     - influxdb2
+
 secrets:
   influxdb2-admin-username:
     file: .env.influxdb2-admin-username
